@@ -1,0 +1,16 @@
+{
+  "name": "feeview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Feeview — 공개 청구의 열람·복사 수수료를 시행규칙 별표로 계산하고 여덟 항목으로 검산하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

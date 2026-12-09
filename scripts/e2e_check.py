@@ -157,7 +157,7 @@ def main() -> int:
         body = page2.inner_text("body")
         ratio = len(HANGUL.findall(body)) / max(1, len(re.findall(r"[A-Za-z\uac00-\ud7af]", body)))
         check("영문판 한글 0.001 미만", ratio < 0.001, f"{ratio:.4f}")
-        check("영문 표본 점수 81.8", page2.inner_text("#score") == "81.8", page2.inner_text("#score"))
+        check("영문 표본 점수 78.6", page2.inner_text("#score") == "78.6", page2.inner_text("#score"))
         check("영문판 lang=en", page2.evaluate("document.documentElement.lang") == "en")
         check("영문판 낱말", "claims" in page2.inner_text("#input-status"), page2.inner_text("#input-status"))
         check("영문판 보고서", "The verdict is" in page2.inner_text("#report-body"), page2.inner_text("#report-body")[:60])

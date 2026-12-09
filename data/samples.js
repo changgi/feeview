@@ -42,7 +42,7 @@ const BAD_EN = [
   "FV-2026-0102,Junho Park,2026-11-24,Documents,Copy,10,B4,,No,None,,No,0,0,700,Collected in person",
   "FV-2026-0103,Haneul Lee,2026-11-25,Documents,Copy,12,A3,,No,None,,Yes,3000,0,4450,Registered post",
   "FV-2026-0104,Minji Choi,2026-11-25,Electronic file,Conversion,10,B4,,No,50%,Non-profit academic body registration,No,0,0,400,Research purpose",
-  "FV-2026-0105,Woojin Jung,2026-11-26,Electronic file,Partial,18,A3,,Yes,None,,Yes,,0,2000,Postage left out",
+  "FV-2026-0105,Woojin Jung,2026-11-26,Electronic file,Partial,18,A3,,Yes,None,,Yes,,0,1500,Postage left out",
   "FV-2026-0106,Jisu Han,2026-11-26,Microfilm,Viewing,14,,,No,None,,No,0,0,900,Two readers",
   "FV-2026-0107,Sehun Oh,2026-11-27,Documents,Duplicate,5,A3,,No,None,,No,0,0,500,Media copy requested",
   "FV-2026-0108,Jian Seo,2026-11-27,Documents,Copy,,B4,,No,None,,No,0,0,700,Quantity omitted",

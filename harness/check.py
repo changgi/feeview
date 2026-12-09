@@ -118,7 +118,7 @@ const want = {
   badScore: 78.6, badGrade: 'B', rows: 12, findings: 10,
   high: 5, med: 3, low: 2,
   computed: 14700, claimed: 14600, diff: -100,
-  cleanScore: 100, cleanFindings: 0, enScore: 81.8,
+  cleanScore: 100, cleanFindings: 0, enScore: 78.6,
   convert: 100, copy: 800, view: 2000,
 };
 const same = Object.entries(want).every(([k, v]) => got[k] === v);

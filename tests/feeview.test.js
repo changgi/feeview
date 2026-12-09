@@ -197,7 +197,7 @@ describe("대장 판정", () => {
 
   it("영문 대장도 같은 단가로 센다", () => {
     const r = analyze(SAMPLE_BAD_EN);
-    expect(r.score).toBe(81.8);
+    expect(r.score).toBe(78.6);
     expect(r.stats.rows).toBe(12);
     expect(r.stats.computedTotal).toBe(14700);
   });

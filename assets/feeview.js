@@ -59,7 +59,7 @@ const COLS = {
   partial: ["부분공개", "지움", "부분공개여부", "partial", "redaction"],
   waiver: ["감면", "감면율", "감면비율", "waiver", "waiver rate"],
   evidence: ["감면증빙", "증빙", "증빙서류", "evidence"],
-  post: ["우송", "우송여부", "우편", "postage flag", "sent by post"],
+  post: ["우송", "우송여부", "우편", "post", "postage flag", "sent by post"],
   postage: ["우송료", "우편요금", "postage"],
   media: ["매체비용", "매체", "media cost", "media"],
   claimed: ["기재수수료", "청구수수료", "수수료", "기재금액", "claimed", "fee claimed"],
